@@ -134,6 +134,30 @@ Please visit https://console.firebase.google.com to create a new project, then r
 carlos@carlos-linux-dev:~/carlosplayground.io$ 
 ```
 
+Project created with ID: carlosplayground
 
+Note: firebase --add showed me projects from my work account, not the personal one I wanted to use. So first:
+```
+carlos@carlos-linux-dev:~/carlosplayground.io$ firebase logout
+✔  Logged out from carlos@...
+carlos@carlos-linux-dev:~/carlosplayground.io$ firebase login
+? Allow Firebase to collect anonymous CLI usage and error reporting information?
+ Yes
 
-   
+Visit this URL on any device to log in:
+https://accounts.google.com/o/oauth2/auth?client_id=...
+
+Waiting for authentication...
+
+✔  Success! Logged in as carlos@nisupu.com
+```
+
+Then
+```
+carlos@carlos-linux-dev:~/carlosplayground.io$ firebase use --add
+? Which project do you want to add? carlosplayground
+? What alias do you want to use for this project? (e.g. staging) development
+
+Created alias development for carlosplayground.
+Now using alias development (carlosplayground)
+```
