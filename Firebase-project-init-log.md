@@ -1,4 +1,4 @@
-
+```
 carlos@carlos-linux-dev:~$ mkdir carlosplayground.io 
 carlos@carlos-linux-dev:~$ cd carlosplayground.io/
 carlos@carlos-linux-dev:~/carlosplayground.io$ ls
@@ -132,7 +132,7 @@ i  Writing project information to .firebaserc...
 Project creation is only available from the Firebase Console
 Please visit https://console.firebase.google.com to create a new project, then run firebase use --add
 carlos@carlos-linux-dev:~/carlosplayground.io$ 
-
+```
 
 
 
